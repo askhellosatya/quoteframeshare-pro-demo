@@ -13,6 +13,6 @@
     { "step": "setSiteOptions", "options": { "blogname": "The Notebook", "blogdescription": "A QuoteFrameShare Pro demo", "permalink_structure": "/%postname%/" } },
     { "step": "updateUserMeta", "meta": { "show_welcome_panel": 0 }, "userId": 1 },
     { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "quoteframeshare-blockquote-share-copy" }, "options": { "activate": true } },
-    { "step": "installPlugin", "pluginData": { "resource": "url", "url": "https://raw.githubusercontent.com/askhellosatya/quoteframeshare-pro-demo/main/quoteframeshare-pro-demo.zip?v=202612150214" }, "options": { "activate": true } }
+    { "step": "installPlugin", "pluginData": { "resource": "url", "url": "https://raw.githubusercontent.com/askhellosatya/quoteframeshare-pro-demo/main/quoteframeshare-pro-demo.zip?v=202612150307" }, "options": { "activate": true } }
   ]
 }
