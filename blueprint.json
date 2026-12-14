@@ -1,0 +1,18 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "QuoteFrameShare Pro demo",
+    "description": "All of QuoteFrameShare Pro, with a guided page, a quote library and sample stats.",
+    "author": "askhellosatya"
+  },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "login": true,
+  "features": { "networking": true },
+  "steps": [
+    { "step": "setSiteOptions", "options": { "blogname": "The Notebook", "blogdescription": "A QuoteFrameShare Pro demo", "permalink_structure": "/%postname%/" } },
+    { "step": "updateUserMeta", "meta": { "show_welcome_panel": 0 }, "userId": 1 },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "quoteframeshare-blockquote-share-copy" }, "options": { "activate": true } },
+    { "step": "installPlugin", "pluginData": { "resource": "url", "url": "https://raw.githubusercontent.com/askhellosatya/quoteframeshare-pro-demo/main/quoteframeshare-pro-demo.zip?v=202612150206" }, "options": { "activate": true } }
+  ]
+}
