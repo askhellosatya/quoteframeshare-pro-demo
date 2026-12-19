@@ -15,6 +15,6 @@
     { "step": "mkdir", "path": "/wordpress/wp-content/mu-plugins" },
     { "step": "writeFile", "path": "/wordpress/wp-content/mu-plugins/qfs-demo-footer.php", "data": "<?php\n/**\n * Plugin Name: QuoteFrameShare demo: hide placeholder social links\n * Description: The default theme's footer ships LinkedIn, Mastodon and RSS icons that link to \"#\". This drops any social link with no real address.\n */\nadd_filter(\n\t'render_block_core/social-link',\n\tfunction ( $html, $block ) {\n\t\t$url = isset( $block['attrs']['url'] ) ? trim( $block['attrs']['url'] ) : '';\n\t\treturn ( '' === $url || '#' === $url ) ? '' : $html;\n\t},\n\t10,\n\t2\n);\nadd_filter(\n\t'render_block_core/social-links',\n\tfunction ( $html ) {\n\t\treturn false === strpos( $html, '<li' ) ? '' : $html;\n\t}\n);\n" },
     { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "quoteframeshare-blockquote-share-copy" }, "options": { "activate": true } },
-    { "step": "installPlugin", "pluginData": { "resource": "url", "url": "https://raw.githubusercontent.com/askhellosatya/quoteframeshare-pro-demo/main/quoteframeshare-pro-demo.zip?v=202612160046" }, "options": { "activate": true } }
+    { "step": "installPlugin", "pluginData": { "resource": "url", "url": "https://raw.githubusercontent.com/askhellosatya/quoteframeshare-pro-demo/main/quoteframeshare-pro-demo.zip?v=202612191644" }, "options": { "activate": true } }
   ]
 }
